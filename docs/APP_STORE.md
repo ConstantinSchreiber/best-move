@@ -1,16 +1,15 @@
 # Publishing Best Move
 
-**Status (19 November 2026): 1.0 LIVE, 1.1 waiting for review.** Version 1.0 was approved on
-18 November (18:05 CET) and is on the App Store worldwide:
+**Status (20 November 2026): 1.1 LIVE** on the App Store worldwide:
 https://apps.apple.com/us/app/best-move-chess-scanner-ai/id6834895609
 
-Version 1.1 (build 263232130, git tag `v1.1`) was submitted on 19 November: iPad support, the
-interface in 15 languages, the analysis shared as an image, the system rating prompt after the
+Version 1.1 (build 263232130, git tag `v1.1`) was submitted on 19 November and approved on
+20 November (18:52 CET, about 20 hours later): iPad support, the interface in 15 languages, the analysis shared as an image, the system rating prompt after the
 second clean scan (`ReviewPrompter`), and an Arabic (ar-SA) listing; iPhone and iPad screenshots
-in every listing language. Released automatically once approved. After approval: update
-`docs/index.html` ("for iPhone" → "for iPhone and iPad").
+in every listing language.
 
-History: version 1.0 (build 263181930, git tag `v1.0`) was submitted on 14 November. On 15 November App Review answered with **Guideline 2.1 – Information Needed** (not
+History: version 1.0 (build 263181930, git tag `v1.0`) was submitted on 14 November and approved on
+18 November (18:05 CET). On 15 November App Review answered with **Guideline 2.1 – Information Needed** (not
 a rejection of the app itself): they want a screen recording from a physical device, starting at
 app launch, plus answers about purpose, usage, external services, regional differences and
 third-party material. On 16 November the answers (`docs/store/review-notes.txt`) went into the
