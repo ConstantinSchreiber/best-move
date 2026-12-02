@@ -6,8 +6,8 @@ import argparse, json, sys
 import cv2, numpy as np, torch
 from PIL import Image, ImageOps
 sys.path.insert(0, os.path.dirname(os.path.dirname(os.path.abspath(__file__))))
-from tempo_vision.models import BoardDetector
-from tempo_vision.pipeline import detect_pass, zoom_crop, quad_ok, ZOOM_MIN_CONF_RATIO
+from bestmove_vision.models import BoardDetector
+from bestmove_vision.pipeline import detect_pass, zoom_crop, quad_ok, ZOOM_MIN_CONF_RATIO
 
 ap = argparse.ArgumentParser()
 ap.add_argument("ckpt")

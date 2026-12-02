@@ -15,9 +15,9 @@ import torch.nn.functional as F
 from torch.utils.data import ConcatDataset, DataLoader, Dataset
 
 sys.path.insert(0, os.path.dirname(os.path.dirname(os.path.abspath(__file__))))
-from tempo_vision.models import BoardDetector, BoardReader
-from tempo_vision.synth import heatmap_targets
-from tempo_vision.decode import decode_heatmaps
+from bestmove_vision.models import BoardDetector, BoardReader
+from bestmove_vision.synth import heatmap_targets
+from bestmove_vision.decode import decode_heatmaps
 
 SIGMA = 1.5
 STRIDE = 4

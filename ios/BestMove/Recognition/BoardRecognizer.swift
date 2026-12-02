@@ -4,7 +4,7 @@ import ChessCore
 
 /// On-device board recognition: BoardDetector finds the four board corners, the board is
 /// perspective-corrected, and BoardReader classifies all 64 squares in one pass.
-/// A 1:1 port of `ml/tempo_vision/pipeline.py`; constants and conventions are in `ml/CONTRACT.md`.
+/// A 1:1 port of `ml/bestmove_vision/pipeline.py`; constants and conventions are in `ml/CONTRACT.md`.
 final class BoardRecognizer: @unchecked Sendable {
     static let shared = BoardRecognizer()
 

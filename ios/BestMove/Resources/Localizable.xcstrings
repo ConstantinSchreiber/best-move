@@ -1576,90 +1576,90 @@
         }
       }
     },
-    "Best Move is free software, released under the GNU General Public License v3. Its complete source code is available at github.com/ConstantinSchreiber/chess-move-analysis.": {
+    "Best Move is free software, released under the GNU General Public License v3. Its complete source code is available at github.com/ConstantinSchreiber/best-move.": {
       "localizations": {
         "ar": {
           "stringUnit": {
             "state": "translated",
-            "value": "Best Move برنامج حر صادر بموجب رخصة GNU General Public License v3. شفرته المصدرية الكاملة متاحة على github.com/ConstantinSchreiber/chess-move-analysis."
+            "value": "Best Move برنامج حر صادر بموجب رخصة GNU General Public License v3. شفرته المصدرية الكاملة متاحة على github.com/ConstantinSchreiber/best-move."
           }
         },
         "de": {
           "stringUnit": {
             "state": "translated",
-            "value": "Best Move ist freie Software, veröffentlicht unter der GNU General Public License v3. Der vollständige Quellcode ist unter github.com/ConstantinSchreiber/chess-move-analysis verfügbar."
+            "value": "Best Move ist freie Software, veröffentlicht unter der GNU General Public License v3. Der vollständige Quellcode ist unter github.com/ConstantinSchreiber/best-move verfügbar."
           }
         },
         "es": {
           "stringUnit": {
             "state": "translated",
-            "value": "Best Move es software libre, publicado bajo la GNU General Public License v3. Su código fuente completo está disponible en github.com/ConstantinSchreiber/chess-move-analysis."
+            "value": "Best Move es software libre, publicado bajo la GNU General Public License v3. Su código fuente completo está disponible en github.com/ConstantinSchreiber/best-move."
           }
         },
         "fr": {
           "stringUnit": {
             "state": "translated",
-            "value": "Best Move est un logiciel libre, publié sous la GNU General Public License v3. Son code source complet est disponible sur github.com/ConstantinSchreiber/chess-move-analysis."
+            "value": "Best Move est un logiciel libre, publié sous la GNU General Public License v3. Son code source complet est disponible sur github.com/ConstantinSchreiber/best-move."
           }
         },
         "id": {
           "stringUnit": {
             "state": "translated",
-            "value": "Best Move adalah perangkat lunak bebas yang dirilis di bawah GNU General Public License v3. Kode sumber lengkapnya tersedia di github.com/ConstantinSchreiber/chess-move-analysis."
+            "value": "Best Move adalah perangkat lunak bebas yang dirilis di bawah GNU General Public License v3. Kode sumber lengkapnya tersedia di github.com/ConstantinSchreiber/best-move."
           }
         },
         "it": {
           "stringUnit": {
             "state": "translated",
-            "value": "Best Move è software libero, rilasciato sotto la GNU General Public License v3. Il codice sorgente completo è disponibile su github.com/ConstantinSchreiber/chess-move-analysis."
+            "value": "Best Move è software libero, rilasciato sotto la GNU General Public License v3. Il codice sorgente completo è disponibile su github.com/ConstantinSchreiber/best-move."
           }
         },
         "ja": {
           "stringUnit": {
             "state": "translated",
-            "value": "Best MoveはGNU General Public License v3のもとで公開されているフリーソフトウェアです。完全なソースコードは github.com/ConstantinSchreiber/chess-move-analysis で入手できます。"
+            "value": "Best MoveはGNU General Public License v3のもとで公開されているフリーソフトウェアです。完全なソースコードは github.com/ConstantinSchreiber/best-move で入手できます。"
           }
         },
         "nl": {
           "stringUnit": {
             "state": "translated",
-            "value": "Best Move is vrije software, uitgebracht onder de GNU General Public License v3. De volledige broncode is beschikbaar op github.com/ConstantinSchreiber/chess-move-analysis."
+            "value": "Best Move is vrije software, uitgebracht onder de GNU General Public License v3. De volledige broncode is beschikbaar op github.com/ConstantinSchreiber/best-move."
           }
         },
         "pl": {
           "stringUnit": {
             "state": "translated",
-            "value": "Best Move to wolne oprogramowanie udostępniane na licencji GNU General Public License v3. Pełny kod źródłowy jest dostępny pod adresem github.com/ConstantinSchreiber/chess-move-analysis."
+            "value": "Best Move to wolne oprogramowanie udostępniane na licencji GNU General Public License v3. Pełny kod źródłowy jest dostępny pod adresem github.com/ConstantinSchreiber/best-move."
           }
         },
         "pt-BR": {
           "stringUnit": {
             "state": "translated",
-            "value": "O Best Move é software livre, distribuído sob a GNU General Public License v3. O código-fonte completo está disponível em github.com/ConstantinSchreiber/chess-move-analysis."
+            "value": "O Best Move é software livre, distribuído sob a GNU General Public License v3. O código-fonte completo está disponível em github.com/ConstantinSchreiber/best-move."
           }
         },
         "ru": {
           "stringUnit": {
             "state": "translated",
-            "value": "Best Move — свободное программное обеспечение, распространяемое по лицензии GNU General Public License v3. Полный исходный код доступен на github.com/ConstantinSchreiber/chess-move-analysis."
+            "value": "Best Move — свободное программное обеспечение, распространяемое по лицензии GNU General Public License v3. Полный исходный код доступен на github.com/ConstantinSchreiber/best-move."
           }
         },
         "tr": {
           "stringUnit": {
             "state": "translated",
-            "value": "Best Move, GNU General Public License v3 kapsamında yayımlanan özgür bir yazılımdır. Kaynak kodunun tamamı github.com/ConstantinSchreiber/chess-move-analysis adresinde bulunur."
+            "value": "Best Move, GNU General Public License v3 kapsamında yayımlanan özgür bir yazılımdır. Kaynak kodunun tamamı github.com/ConstantinSchreiber/best-move adresinde bulunur."
           }
         },
         "uk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Best Move — вільне програмне забезпечення, що поширюється за ліцензією GNU General Public License v3. Повний вихідний код доступний на github.com/ConstantinSchreiber/chess-move-analysis."
+            "value": "Best Move — вільне програмне забезпечення, що поширюється за ліцензією GNU General Public License v3. Повний вихідний код доступний на github.com/ConstantinSchreiber/best-move."
           }
         },
         "zh-Hans": {
           "stringUnit": {
             "state": "translated",
-            "value": "Best Move 是自由软件，依据 GNU General Public License v3 发布。完整源代码可在 github.com/ConstantinSchreiber/chess-move-analysis 获取。"
+            "value": "Best Move 是自由软件，依据 GNU General Public License v3 发布。完整源代码可在 github.com/ConstantinSchreiber/best-move 获取。"
           }
         }
       }

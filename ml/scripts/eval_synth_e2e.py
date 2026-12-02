@@ -6,8 +6,8 @@ for _k in ("OMP_NUM_THREADS", "MKL_NUM_THREADS", "OPENBLAS_NUM_THREADS", "VECLIB
 import argparse, os, random, sys
 import numpy as np
 sys.path.insert(0, os.path.dirname(os.path.dirname(os.path.abspath(__file__))))
-from tempo_vision.synth import Assets, make_scene
-from tempo_vision.pipeline import CoreMLBackend, TorchBackend, scan, placement_fen
+from bestmove_vision.synth import Assets, make_scene
+from bestmove_vision.pipeline import CoreMLBackend, TorchBackend, scan, placement_fen
 
 ap = argparse.ArgumentParser()
 ap.add_argument("--coreml")
@@ -38,10 +38,10 @@ for i in range(a.n):
     pred = res.fen.split()[0]
     place += gt == pred
     orient += res.flipped == info["flipped"]
-    sq += sum(1 for s in range(64) if res.board[s] == ("empty" if info["board"][s] == 0 else __import__("tempo_vision").CLASSES[info["board"][s]]))
+    sq += sum(1 for s in range(64) if res.board[s] == ("empty" if info["board"][s] == 0 else __import__("bestmove_vision").CLASSES[info["board"][s]]))
     # orientation-independent reading quality: compare in image-cell space
-    from tempo_vision.synth import placement_to_cells
-    from tempo_vision import CLASSES as C
+    from bestmove_vision.synth import placement_to_cells
+    from bestmove_vision import CLASSES as C
     pred_cells = placement_to_cells(np.array([C.index(x) for x in res.board]), res.flipped)
     ok = pred_cells == info["cells"]
     raw_ok += (res.raw_cells == info["cells"]).all()

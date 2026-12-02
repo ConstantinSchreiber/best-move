@@ -1,9 +1,9 @@
 {
   "_comment": "App Store listing per locale. Pushed by `node ios/scripts/asc.cjs metadata`. Limits: name/subtitle 30, keywords 100, promo 170, description 4000, whats_new 4000 (not for 1.0).",
   "urls": {
-    "support": "https://constantinschreiber.github.io/chess-move-analysis/",
-    "marketing": "https://constantinschreiber.github.io/chess-move-analysis/",
-    "privacy": "https://constantinschreiber.github.io/chess-move-analysis/privacy.html"
+    "support": "https://constantinschreiber.github.io/best-move/",
+    "marketing": "https://constantinschreiber.github.io/best-move/",
+    "privacy": "https://constantinschreiber.github.io/best-move/privacy.html"
   },
   "copyright": "2026 Constantin Schreiber",
   "locales": {

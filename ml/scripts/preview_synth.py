@@ -1,8 +1,8 @@
 import random, sys, time, os
 import numpy as np, cv2
 sys.path.insert(0, os.path.dirname(os.path.dirname(os.path.abspath(__file__))))
-from tempo_vision.synth import Assets, detector_sample, reader_sample
-from tempo_vision import CLASSES
+from bestmove_vision.synth import Assets, detector_sample, reader_sample
+from bestmove_vision import CLASSES
 
 out = sys.argv[1]
 os.makedirs(out, exist_ok=True)

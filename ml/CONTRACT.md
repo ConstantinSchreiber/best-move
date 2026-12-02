@@ -1,7 +1,7 @@
 # Board recognition — Core ML contract & Swift porting guide
 
 Source of truth for the Swift implementation. The Python reference is
-[`tempo_vision/pipeline.py`](tempo_vision/pipeline.py) (+ [`decode.py`](tempo_vision/decode.py));
+[`bestmove_vision/pipeline.py`](bestmove_vision/pipeline.py) (+ [`decode.py`](bestmove_vision/decode.py));
 port it 1:1. Run `scripts/eval_real.py` to see what "correct" looks like on real images.
 
 ## Conventions
@@ -14,7 +14,7 @@ port it 1:1. Run `scripts/eval_real.py` to see what "correct" looks like on real
 - **Classes** (index → FEN char): `0 empty, 1 P, 2 N, 3 B, 4 R, 5 Q, 6 K, 7 p, 8 n, 9 b, 10 r, 11 q, 12 k`.
 - Apply the photo's EXIF/UIImage orientation first (render to an upright CGImage).
 
-## Models (`ios/Tempo/Resources/Models/`)
+## Models (`ios/BestMove/Resources/Models/`)
 
 Both are ML Programs, fp16 weights/compute, minimum deployment iOS 17. Read the input size from
 the model description (`imageConstraint.pixelsWide`) — don't hard-code 384.

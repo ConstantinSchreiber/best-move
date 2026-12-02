@@ -1,4 +1,4 @@
-"""Tempo board-recognition: synthetic data, models, and the reference inference pipeline."""
+"""Best Move board recognition: synthetic data, models, and the reference inference pipeline."""
 
 CLASSES = ["empty", "P", "N", "B", "R", "Q", "K", "p", "n", "b", "r", "q", "k"]
 CLASS_INDEX = {c: i for i, c in enumerate(CLASSES)}

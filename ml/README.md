@@ -1,4 +1,4 @@
-# Tempo board recognition (ML)
+# Best Move board recognition (ML)
 
 Two small Core ML models turn a screenshot or a photo of a screen into a FEN, fully on device:
 
@@ -7,9 +7,9 @@ Two small Core ML models turn a screenshot or a photo of a screen into a FEN, fu
    (ResNet-18 trunk, ~9 MB fp16).
 
 The Swift port follows [`CONTRACT.md`](CONTRACT.md); the Python reference is
-[`tempo_vision/pipeline.py`](tempo_vision/pipeline.py).
+[`bestmove_vision/pipeline.py`](bestmove_vision/pipeline.py).
 
-Both models are trained only on **synthetic** data rendered by [`tempo_vision/synth.py`](tempo_vision/synth.py):
+Both models are trained only on **synthetic** data rendered by [`bestmove_vision/synth.py`](bestmove_vision/synth.py):
 38 lichess piece sets, lichess board textures + procedural colour pairs, realistic positions from the
 CC0 lichess database (70 %) mixed with random placements (30 %), coordinates, last-move highlights,
 arrows, move dots, check glow, UI clutter, phone/desktop/tablet screenshots and simulated photos of
@@ -32,8 +32,8 @@ cd ml
 scripts/run_frozen.sh det scripts/train.py detector --data data/det_v1 --out checkpoints/detector_v1.pt --epochs 2
 scripts/run_frozen.sh rdr scripts/train.py reader --data data/reader_v1 --out checkpoints/reader_v1.pt --epochs 3
 .venv/bin/python scripts/export_coreml.py --detector checkpoints/detector_v1.pt --reader checkpoints/reader_v1.pt \
-    --out ../ios/Tempo/Resources/Models
-.venv/bin/python scripts/eval_real.py --coreml ../ios/Tempo/Resources/Models testdata/real ../ios/Tempo/Resources/Samples
+    --out ../ios/BestMove/Resources/Models
+.venv/bin/python scripts/eval_real.py --coreml ../ios/BestMove/Resources/Models testdata/real ../ios/BestMove/Resources/Samples
 .venv/bin/python scripts/make_samples.py               # in-app "Try a sample image" pictures
 ```
 

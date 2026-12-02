@@ -94,7 +94,7 @@ struct SettingsView: View {
                                 linkRow("Licenses & acknowledgements", icon: "doc.text")
                             }
                             Divider().overlay(Palette.stroke)
-                            Link(destination: URL(string: "https://github.com/ConstantinSchreiber/chess-move-analysis")!) {
+                            Link(destination: URL(string: "https://github.com/ConstantinSchreiber/best-move")!) {
                                 linkRow("Source code", icon: "chevron.left.forwardslash.chevron.right")
                             }
                         }
@@ -171,7 +171,7 @@ struct LicensesView: View {
                     Spacer()
                 }
                 Text("Licenses").font(.display(30)).foregroundStyle(Palette.textPrimary)
-                block("Best Move", "Best Move is free software, released under the GNU General Public License v3. Its complete source code is available at github.com/ConstantinSchreiber/chess-move-analysis.")
+                block("Best Move", "Best Move is free software, released under the GNU General Public License v3. Its complete source code is available at github.com/ConstantinSchreiber/best-move.")
                 block("Stockfish 19", "Copyright © the Stockfish developers (see AUTHORS). Licensed under the GNU General Public License v3. stockfishchess.org — github.com/official-stockfish/Stockfish")
                 block("Piece sets", LocalizedStringKey(PieceSet.allCases.map { "\($0.name): \($0.credit)" }.joined(separator: "\n")))
                 block("Board recognition", "Neural networks trained for Best Move on synthetic boards rendered from openly licensed piece sets and positions from the lichess.org open database (CC0).")

@@ -1,13 +1,13 @@
 """Run the full reference pipeline on labelled real images and report per-image results.
 
-  python scripts/eval_real.py --coreml ../ios/Tempo/Resources/Models testdata/real testdata/private
+  python scripts/eval_real.py --coreml ../ios/BestMove/Resources/Models testdata/real testdata/private
   python scripts/eval_real.py --torch checkpoints/detector.pt checkpoints/reader.pt testdata/real
 """
 import argparse, json, os, sys
 import cv2, numpy as np
 from PIL import Image, ImageOps
 sys.path.insert(0, os.path.dirname(os.path.dirname(os.path.abspath(__file__))))
-from tempo_vision.pipeline import CoreMLBackend, TorchBackend, scan, placement_fen
+from bestmove_vision.pipeline import CoreMLBackend, TorchBackend, scan, placement_fen
 
 ap = argparse.ArgumentParser()
 ap.add_argument("dirs", nargs="+")
@@ -24,7 +24,7 @@ tot = dict(n=0, placement=0, orient=0, stm=0, squares=0, full=0)
 for d in a.dirs:
     if os.path.exists(os.path.join(d, "labels.json")):
         labels = json.load(open(os.path.join(d, "labels.json")))
-    else:  # in-app samples (ios/Tempo/Resources/Samples/samples.json)
+    else:  # in-app samples (ios/BestMove/Resources/Samples/samples.json)
         import chess
         labels = []
         for smp in json.load(open(os.path.join(d, "samples.json")))["samples"]:

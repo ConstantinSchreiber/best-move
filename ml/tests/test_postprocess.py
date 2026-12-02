@@ -2,10 +2,10 @@
 import os, sys
 import numpy as np
 sys.path.insert(0, os.path.dirname(os.path.dirname(os.path.abspath(__file__))))
-from tempo_vision import CLASSES
-from tempo_vision.pipeline import (side_to_move, castling_rights, en_passant, placement_fen, fix_kings,
+from bestmove_vision import CLASSES
+from bestmove_vision.pipeline import (side_to_move, castling_rights, en_passant, placement_fen, fix_kings,
                                    fix_back_rank_pawns, decide_flipped, cell_to_square)
-from tempo_vision.synth import parse_placement, sq_to_cell
+from bestmove_vision.synth import parse_placement, sq_to_cell
 import chess
 
 

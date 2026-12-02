@@ -4,8 +4,8 @@ import coremltools as ct
 import numpy as np
 import torch
 sys.path.insert(0, os.path.dirname(os.path.dirname(os.path.abspath(__file__))))
-from tempo_vision.models import BoardDetector, BoardReader
-from tempo_vision import CLASSES
+from bestmove_vision.models import BoardDetector, BoardReader
+from bestmove_vision import CLASSES
 
 ap = argparse.ArgumentParser()
 ap.add_argument("--detector", required=True)
@@ -25,7 +25,7 @@ m = ct.convert(tr, inputs=[ct.ImageType(name="image", shape=(1, 3, a.S, a.S), sc
                minimum_deployment_target=ct.target.iOS17, compute_precision=ct.precision.FLOAT16)
 m.short_description = ("Chess board corner detector. Input: letterboxed RGB image (longer side scaled to the input size, "
                        "centred, black padding). Output: sigmoid heatmaps [1,4,S/4,S/4] for corners TL,TR,BR,BL in image space.")
-m.author = "Tempo"
+m.author = "Best Move"
 m.license = "GPL-3.0-or-later"
 m.version = a.version
 m.user_defined_metadata.update({"stride": "4", "corner_order": "TL,TR,BR,BL", "letterbox": "centered,black"})
@@ -40,7 +40,7 @@ m = ct.convert(tr, inputs=[ct.ImageType(name="image", shape=(1, 3, a.R, a.R), sc
 m.short_description = ("Chess board reader. Input: board rectified corner-to-corner. Outputs: pieces [1,8,8,13] softmax "
                        "(row 0 = top, classes " + ",".join(CLASSES) + "), highlight [1,8,8] sigmoid (last-move tint), "
                        "flipped [1] sigmoid (board shown from Black's side).")
-m.author = "Tempo"
+m.author = "Best Move"
 m.license = "GPL-3.0-or-later"
 m.version = a.version
 m.user_defined_metadata.update({"classes": ",".join(CLASSES), "layout": "row0=top,col0=left"})

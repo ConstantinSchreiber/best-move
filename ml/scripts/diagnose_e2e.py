@@ -5,9 +5,9 @@ os.environ.setdefault("OMP_NUM_THREADS", "1")
 import argparse, collections, random, sys
 import numpy as np
 sys.path.insert(0, os.path.dirname(os.path.dirname(os.path.abspath(__file__))))
-from tempo_vision import CLASSES
-from tempo_vision.synth import Assets, make_scene, placement_to_cells
-from tempo_vision.pipeline import CoreMLBackend, scan
+from bestmove_vision import CLASSES
+from bestmove_vision.synth import Assets, make_scene, placement_to_cells
+from bestmove_vision.pipeline import CoreMLBackend, scan
 
 ap = argparse.ArgumentParser()
 ap.add_argument("--coreml", required=True)

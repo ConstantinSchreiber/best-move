@@ -34,8 +34,8 @@ with `resolved: true`, then PATCH the `reviewSubmissions` entry with `submitted:
 | Age rating | 4+ (every questionnaire answer "none") |
 | App Privacy | Data Not Collected (published) |
 | EU DSA | non-trader (account level) |
-| Support / marketing URL | https://constantinschreiber.github.io/chess-move-analysis/ |
-| Privacy policy | https://constantinschreiber.github.io/chess-move-analysis/privacy.html |
+| Support / marketing URL | https://constantinschreiber.github.io/best-move/ |
+| Privacy policy | https://constantinschreiber.github.io/best-move/privacy.html |
 
 ## Where the listing lives
 
@@ -121,7 +121,7 @@ App Review emails go to the account's Apple ID mail address.
 - Notes:
 
 ```
-No account is needed. To try the app without a chess board: tap "Scan position", then "Try a sample", pick one of the two samples and tap "Analyze". Best Move reads chess boards shown on screens (chess websites and apps) from the camera, Photos or a pasted image, and the Stockfish chess engine (GPLv3) runs on the device. The app makes no network requests of its own; the menu item "Open on lichess.org" opens Safari. Source code: https://github.com/ConstantinSchreiber/chess-move-analysis
+No account is needed. To try the app without a chess board: tap "Scan position", then "Try a sample", pick one of the two samples and tap "Analyze". Best Move reads chess boards shown on screens (chess websites and apps) from the camera, Photos or a pasted image, and the Stockfish chess engine (GPLv3) runs on the device. The app makes no network requests of its own; the menu item "Open on lichess.org" opens Safari. Source code: https://github.com/ConstantinSchreiber/best-move
 ```
 
 ## Review risks

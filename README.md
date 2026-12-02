@@ -22,7 +22,7 @@ ios/
     Board/                 BoardView (Canvas squares + animated pieces), themes, piece sets
     Home/                  home screen, SceneKit hero (rendered off-main, cached)
     Scan/                  scan sheet, live camera, review + position editor
-    Recognition/           Core ML pipeline (port of ml/tempo_vision/pipeline.py)
+    Recognition/           Core ML pipeline (port of ml/bestmove_vision/pipeline.py)
     Analysis/              AnalysisModel (move tree + engine), analysis screen
     Settings/, Storage/    preferences, recent positions
     Resources/             assets, Core ML models, NNUE (downloaded), samples

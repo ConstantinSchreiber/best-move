@@ -5,10 +5,10 @@ for _k in ("OMP_NUM_THREADS", "VECLIB_MAXIMUM_THREADS"):
 import argparse, random, sys
 import numpy as np, torch
 sys.path.insert(0, os.path.dirname(os.path.dirname(os.path.abspath(__file__))))
-from tempo_vision.models import BoardDetector
-from tempo_vision.synth import Assets, make_scene
-from tempo_vision import pipeline as P
-from tempo_vision.decode import decode_heatmaps, decode_quad
+from bestmove_vision.models import BoardDetector
+from bestmove_vision.synth import Assets, make_scene
+from bestmove_vision import pipeline as P
+from bestmove_vision.decode import decode_heatmaps, decode_quad
 
 ap = argparse.ArgumentParser()
 ap.add_argument("ckpt")
